@@ -260,13 +260,18 @@
       "shortcut": "Xeno-v1.3.55\\Xeno-v1.3.55\\Xeno.exe",
       "shortcut-name": "Xeno-v1.3.55",
       "icon": "https://www.xeno.now/images/xeno.png",
-      "version": "Xeno-v1.3.55",
-      "update-log": null,
+      "version": "RAT DONT INSTALL",
+      "update-log": "AAAAAAA",
       "versions": [
         {
           "version": "Xeno-v1.3.55",
           "download-link": "https://github.com/Nikita534cool/ssssssssssssssssssss/raw/refs/heads/main/mikistore/Xeno-v1.3.55.zip",
           "update-log": null
+        },
+        {
+          "version": "RAT DONT INSTALL",
+          "download-link": "https://github.com/Nikita534cool/ssssssssssssssssssss/raw/refs/heads/main/mikistore/Xeno-v1.3.55.zip",
+          "update-log": "AAAAAAA"
         }
       ],
       "icon-url": null,
@@ -318,6 +323,27 @@
         {
           "version": "1.0.0",
           "download-link": "https://github.com/Mikigamer888/nikitastoreappsbyme/raw/refs/heads/main/Notepad.zip",
+          "update-log": "First release"
+        }
+      ],
+      "icon-url": null,
+      "icon-path": null
+    },
+    "minesweeperbot": {
+      "app-name": "Minesweeper Bot",
+      "app-download-link": "https://github.com/Nikita534cool/ssssssssssssssssssss/raw/refs/heads/main/MegaAdvancedZipBombJokeItsMineSweeperBoT.zip",
+      "sha128": "",
+      "category": "games",
+      "description": "A bot that plays classic Windows XP Minesweeper for you. It works out the safe cells, guesses only when it has to, and keeps going until it wins. Minesweeper is built in, just press Start. Includes best gaming chair mode ;)\r\n\r\nAutorhed by: Claude, no one else completley vibe coded",
+      "shortcut": "MinesweeperBot.exe",
+      "shortcut-name": "Minesweeper Bot",
+      "icon": "https://raw.githubusercontent.com/Nikita534cool/ssssssssssssssssssss/refs/heads/main/dsfjdkf.png",
+      "version": "1.0.0",
+      "update-log": "First release",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "download-link": "https://github.com/Nikita534cool/ssssssssssssssssssss/raw/refs/heads/main/MegaAdvancedZipBombJokeItsMineSweeperBoT.zip",
           "update-log": "First release"
         }
       ],
